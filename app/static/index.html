@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FundWise 金策助手 · 退休公积金咨询</title><link rel="icon" type="image/svg+xml" href="/static/brand.svg"><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div class="bar"><a class="brand" href="/"><img src="/static/brand.svg" width="38" height="38" alt="">FundWise</a>
+<nav><button id="home" class="on">智能咨询</button><button id="library">政策库</button></nav><button id="zoom" aria-pressed="false"><b>Aᴀ</b> 大字模式</button><button id="new"><i data-icon="plus"></i>新对话</button></div></header>
+<main>
+<section id="welcome"><img src="/static/brand.svg" width="46" height="46" alt=""><h1>你好，有什么可以帮你？</h1></section>
+<section id="chat" hidden aria-live="polite"></section>
+<form id="ask"><small id="hint" role="status" hidden></small><textarea id="question" autocomplete="off" maxlength="300" rows="1" aria-label="咨询问题" placeholder="给 FundWise 发消息…" required></textarea>
+<div class="controls"><button type="button" id="place"><i data-icon="pin"></i><span id="city">缴存地</span><i data-icon="down"></i></button><span id="engine"><i data-icon="globe"></i>DeepSeek · 自主检索</span><button id="send" disabled aria-label="发送问题"><i data-icon="arrow"></i></button></div>
+</form>
+<section id="popular"><div class="sectionTitle"><button id="rotate"><i data-icon="refresh"></i>换一批</button></div><div id="cards"></div></section>
+<section id="docs" hidden><h2>政策库</h2><p>按缴存地查看已收录的政策摘要，点击文件标题可核对官方原文。</p><div id="filters"><input type="search" id="filter" aria-label="搜索政策" placeholder="按标题、材料或办理事项搜索"><div id="regions"></div></div><div id="sources" aria-live="polite"></div></section>
+<footer><i data-icon="shield"></i> 对话将发送至 DeepSeek，请勿输入个人敏感信息。政策以官方发布为准。</footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="sectionTitle"><h2 id="dialogTitle"></h2><button id="close" aria-label="关闭">×</button></div><div id="options"></div></dialog>
+<script src="/static/ui.js"></script></body></html>

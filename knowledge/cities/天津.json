@@ -1,0 +1,18 @@
+{
+  "code": "1201",
+  "city": "天津",
+  "documents": [
+    {
+      "city": "天津",
+      "title": "住房公积金提取_办事问答专题_天津政务网",
+      "url": "https://www.tj.gov.cn/beta/zmhd/WDK/WDZT/BSWDZT/202610/t20261009_7403201.html",
+      "published": "2025-04-30",
+      "source": "政府门户或部门网站",
+      "checked": "2026-12-30T10:20:22+00:00",
+      "sha256": "b66b0d5de1bf2069d668b9acc4a30cedccf7dfc5442ea3529ea97317b48f04cd",
+      "origin": "https://www.tj.gov.cn/beta/zmhd/WDK/WDZT/BSWDZT/202610/t20261009_7403201.html",
+      "score": 13,
+      "excerpt": "… 4．其他情形提取住房公积金 （1）问： 职工离退休、丧失劳动能力、到国外或港澳台地区定居如何提取住房公积金？ 答：职工发生离退休、完全丧失劳动能力并与单位终止劳动关系、到国外或者港澳台地区定居等情形之一的，可以提取本人住房公积金账户内的全部金额，同时注销个人住房公积金账户。 "
+    }
+  ]
+}

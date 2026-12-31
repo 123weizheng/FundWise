@@ -1,0 +1,20 @@
+[project]
+name = "fundwise"
+version = "0.2.0"
+description = "FundWise 金策助手，面向离退休职工的住房公积金政策咨询智能体"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "deepagents>=0.4",
+    "langchain-openai",
+    "httpx",
+    "python-dotenv",
+    "langgraph-checkpoint-sqlite",
+    "beautifulsoup4>=4.15.0",
+]
+[dependency-groups]
+dev = ["pytest", "ruff"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
